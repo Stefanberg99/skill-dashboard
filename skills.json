@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-12-05T08:45:36.432754Z",
-  "hash": "5658ee91e029dc08dcb55042a53a293d",
+  "synced_at": "2026-12-05T09:56:07.110847Z",
+  "hash": "d28a04bf8caa294fe03d0f0b8b09125b",
   "skills": [
     {
       "name": "agent-builder",
@@ -997,6 +997,18 @@
       "source_color": "#38bdf8",
       "first_seen": "2026-11-14T09:01:33.916244Z",
       "category": "Design"
+    },
+    {
+      "name": "motion-designer",
+      "what": "The pictures a talking video cuts to, drawn so a stranger with the sound off reads what the speaker says. Built on one creator's Shorts and paid ads in December 2026, where the owner called the result \"significantly better\" than the old library and made it the standard \"for all the upcoming cards and motions\"; then a\u2026",
+      "when": "making the animations inside a talking video (Shorts, Reels, TikToks, video ads, explainers, cut-ins in a YouTube video) so every point the speaker makes becomes a full-screen animated scene that shows the very thing said, in the speaker's own words, landing on the word, in a finished solid look; and when building, judging or upgrading a reusable library of such scenes. Fires on \"motion design\", \"motion designer\", \"animate what he says\", \"visualize what is being said\", \"animations for the shorts\", \"animations for the ads\", \"b-roll animations\", \"the animations look cheap\", \"generic\" or \"templated\", \"upgrade the motion library\", \"make the motions better\", \"a scene for this sentence\", \"explainer animations\", \"critique these animations\". Includes a Remotion starter kit, a frame bench, a cold critic and an old-beside-new review page. Not for app or website micro-interactions (motion-design, animate), a motion graphic with no speaker (motion-graphics) or a product launch film (saas-animation).",
+      "raw_desc": "Use when making the animations inside a talking video (Shorts, Reels, TikToks, video ads, explainers, cut-ins in a YouTube video) so every point the speaker makes becomes a full-screen animated scene that shows the very thing said, in the speaker's own words, landing on the word, in a finished solid look; and when building, judging or upgrading a reusable library of such scenes. Fires on \"motion design\", \"motion designer\", \"animate what he says\", \"visualize what is being said\", \"animations for the shorts\", \"animations for the ads\", \"b-roll animations\", \"the animations look cheap\", \"generic\" or \"templated\", \"upgrade the motion library\", \"make the motions better\", \"a scene for this sentence\", \"explainer animations\", \"critique these animations\". Includes a Remotion starter kit, a frame bench, a cold critic and an old-beside-new review page. Not for app or website micro-interactions (motion-design, animate), a motion graphic with no speaker (motion-graphics) or a product launch film (saas-animation).",
+      "folder": "motion-designer",
+      "source": "personal",
+      "source_label": "Your Skills",
+      "source_color": "#38bdf8",
+      "first_seen": "2026-12-05T09:56:07.110847Z",
+      "category": "Video"
     },
     {
       "name": "motion-graphics",
