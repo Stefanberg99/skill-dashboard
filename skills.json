@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-04T15:39:15.371399Z",
+  "synced_at": "2026-12-05T08:45:36.432754Z",
   "hash": "5658ee91e029dc08dcb55042a53a293d",
   "skills": [
     {
@@ -868,9 +868,9 @@
     },
     {
       "name": "learn",
-      "what": "Turn a topic or source into understanding, recall, a study resource, practice or another requested output. Use for /learn, teach me X, make a primer/playbook/guide/quiz/infographic, book sessions, or process this/add this to the vault. Choose use, form and connections from the material and recorded intent. Reuse existing resources; knowledge-only and assistant-context routes need no page. Outputs use the existing Learning Library or KnowledgeOS home. Preparation never establishes learning or starts an action, experiment or reminder. NOT for a deep cited research paper (research), a one-fact lookup, or a skill aspiration that requests no materials.",
+      "what": "Turn Stefan's learning material into resources he can apply, understand deeply, recall and explain. Use for /learn, processing a course, book, playbook, transcript, mentor note or domain note into KnowledgeOS (Meesterwerk), a course list, a study page, its quiz and Practice entry. Also teach me X, a primer, guide, quiz or infographic, book sessions, process this into the vault (reference/other-uses.md). NOT for a deep cited research paper (research) or a one-fact lookup.",
       "when": "",
-      "raw_desc": "Turn a topic or source into understanding, recall, a study resource, practice or another requested output. Use for /learn, teach me X, make a primer/playbook/guide/quiz/infographic, book sessions, or process this/add this to the vault. Choose use, form and connections from the material and recorded intent. Reuse existing resources; knowledge-only and assistant-context routes need no page. Outputs use the existing Learning Library or KnowledgeOS home. Preparation never establishes learning or starts an action, experiment or reminder. NOT for a deep cited research paper (research), a one-fact lookup, or a skill aspiration that requests no materials.",
+      "raw_desc": "Turn Stefan's learning material into resources he can apply, understand deeply, recall and explain. Use for /learn, processing a course, book, playbook, transcript, mentor note or domain note into KnowledgeOS (Meesterwerk), a course list, a study page, its quiz and Practice entry. Also teach me X, a primer, guide, quiz or infographic, book sessions, process this into the vault (reference/other-uses.md). NOT for a deep cited research paper (research) or a one-fact lookup.",
       "folder": "learn",
       "source": "personal",
       "source_label": "Your Skills",
@@ -2020,9 +2020,9 @@
     },
     {
       "name": "artifact-emulator",
-      "what": "See a page, slide deck or design canvas artifact you made, close to how a person will see it: open its files in the real artifact viewer inside this session, then screenshot it and read its console errors with a short Playwright script. Use it when the person asks to see or check how it looks, or when the artifact type's own instructions tell you to check. Where a type's instructions say not to check unless asked, they win. Never a step before saving or publishing, nor a routine after every save. Not for web apps or pages that are not artifacts. Only where your shell runs in Anthropic's cloud (a cloud session, or a chat that has a shell): where it cannot run, its script stops with a one-line reason. Only you see the result.",
+      "what": "See a page, slide deck or design canvas artifact you made, close to how a person will see it: open its files in the real artifact viewer inside this cloud session, then screenshot it and read its console errors with a short Python Playwright script. Use it when the person asks to see or check how it looks, or when the artifact type's own instructions tell you to check. Where a type's instructions say not to check unless asked, they win. Never a step before saving or publishing, nor a routine after every save. Not for web apps or pages that are not artifacts. Cloud sessions only (built for cloud Cowork): elsewhere its script stops with a one-line reason. Only you see the result.",
       "when": "",
-      "raw_desc": "See a page, slide deck or design canvas artifact you made, close to how a person will see it: open its files in the real artifact viewer inside this session, then screenshot it and read its console errors with a short Playwright script. Use it when the person asks to see or check how it looks, or when the artifact type's own instructions tell you to check. Where a type's instructions say not to check unless asked, they win. Never a step before saving or publishing, nor a routine after every save. Not for web apps or pages that are not artifacts. Only where your shell runs in Anthropic's cloud (a cloud session, or a chat that has a shell): where it cannot run, its script stops with a one-line reason. Only you see the result.",
+      "raw_desc": "See a page, slide deck or design canvas artifact you made, close to how a person will see it: open its files in the real artifact viewer inside this cloud session, then screenshot it and read its console errors with a short Python Playwright script. Use it when the person asks to see or check how it looks, or when the artifact type's own instructions tell you to check. Where a type's instructions say not to check unless asked, they win. Never a step before saving or publishing, nor a routine after every save. Not for web apps or pages that are not artifacts. Cloud sessions only (built for cloud Cowork): elsewhere its script stops with a one-line reason. Only you see the result.",
       "folder": "artifact-emulator",
       "source": "anthropic",
       "source_label": "Anthropic",
