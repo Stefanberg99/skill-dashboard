@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-12-05T18:21:52.410362Z",
-  "hash": "d28a04bf8caa294fe03d0f0b8b09125b",
+  "synced_at": "2026-12-05T18:39:57.143704Z",
+  "hash": "ee744b10de4fafcc94b1e4ab37558f1b",
   "skills": [
     {
       "name": "agent-builder",
@@ -2029,18 +2029,6 @@
       "source_color": "#38bdf8",
       "first_seen": "2026-07-17T09:53:19.181031Z",
       "category": "Video"
-    },
-    {
-      "name": "artifact-emulator",
-      "what": "See a page, slide deck or design canvas artifact you made, close to how a person will see it: open its files in the real artifact viewer inside this cloud session, then screenshot it and read its console errors with a short Python Playwright script. Use it when the person asks to see or check how it looks, or when the artifact type's own instructions tell you to check. Where a type's instructions say not to check unless asked, they win. Never a step before saving or publishing, nor a routine after every save. Not for web apps or pages that are not artifacts. Cloud sessions only (built for cloud Cowork): elsewhere its script stops with a one-line reason. Only you see the result.",
-      "when": "",
-      "raw_desc": "See a page, slide deck or design canvas artifact you made, close to how a person will see it: open its files in the real artifact viewer inside this cloud session, then screenshot it and read its console errors with a short Python Playwright script. Use it when the person asks to see or check how it looks, or when the artifact type's own instructions tell you to check. Where a type's instructions say not to check unless asked, they win. Never a step before saving or publishing, nor a routine after every save. Not for web apps or pages that are not artifacts. Cloud sessions only (built for cloud Cowork): elsewhere its script stops with a one-line reason. Only you see the result.",
-      "folder": "artifact-emulator",
-      "source": "anthropic",
-      "source_label": "Anthropic",
-      "source_color": "#8b5cf6",
-      "first_seen": "2026-10-27T18:35:47.257543Z",
-      "category": "Deploy"
     },
     {
       "name": "built-in-browser",
