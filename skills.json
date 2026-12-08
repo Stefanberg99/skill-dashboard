@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-08T07:55:41.554000Z",
+  "synced_at": "2026-12-08T17:27:44.606242Z",
   "hash": "ee744b10de4fafcc94b1e4ab37558f1b",
   "skills": [
     {
@@ -868,9 +868,9 @@
     },
     {
       "name": "learn",
-      "what": "Turn Stefan's learning material into resources he can apply, understand deeply, recall and explain. Use for /learn, processing a course, book, playbook, transcript, mentor note or domain note into KnowledgeOS (Meesterwerk), a course list, a study page, its quiz and Practice entry. Also teach me X, a primer, guide, quiz or infographic, book sessions, process this into the vault (reference/other-uses.md). NOT for a deep cited research paper (research) or a one-fact lookup.",
+      "what": "Turn Stefan's learning material into resources he can apply, understand deeply, recall and explain. Use for /learn, processing a course, book, playbook, transcript, mentor note or domain note into KnowledgeOS (Meesterwerk), a course list, a study page, its lesson file, quiz and Practice entry. Also teach me X, a primer, guide, quiz or infographic, book sessions, process this into the vault (reference/other-uses.md). NOT for a deep cited research paper (research) or a one-fact lookup.",
       "when": "",
-      "raw_desc": "Turn Stefan's learning material into resources he can apply, understand deeply, recall and explain. Use for /learn, processing a course, book, playbook, transcript, mentor note or domain note into KnowledgeOS (Meesterwerk), a course list, a study page, its quiz and Practice entry. Also teach me X, a primer, guide, quiz or infographic, book sessions, process this into the vault (reference/other-uses.md). NOT for a deep cited research paper (research) or a one-fact lookup.",
+      "raw_desc": "Turn Stefan's learning material into resources he can apply, understand deeply, recall and explain. Use for /learn, processing a course, book, playbook, transcript, mentor note or domain note into KnowledgeOS (Meesterwerk), a course list, a study page, its lesson file, quiz and Practice entry. Also teach me X, a primer, guide, quiz or infographic, book sessions, process this into the vault (reference/other-uses.md). NOT for a deep cited research paper (research) or a one-fact lookup.",
       "folder": "learn",
       "source": "personal",
       "source_label": "Your Skills",
